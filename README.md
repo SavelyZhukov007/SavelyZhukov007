@@ -21,14 +21,14 @@
 
 ## 🧭 Технологический радар
 
-Моя текущая карта технологий. Уровни отражают личный опыт и планы развития.
+![Круговая карта языков, технологий, инструментов и платформ](./tech-radar.svg)
 
-| Уровень | Технологии и направления |
-| --- | --- |
-| **Adopt · Использую регулярно** | C# / .NET, Python, HTML / CSS / JavaScript, Git, Docker / Docker Compose |
-| **Trial · Применяю в проектах** | React, FastAPI, OpenVINO, компьютерное зрение, PHP |
-| **Assess · Исследую** | RAG, NLP, Qiskit, QKD, ML-KEM |
-| **Hold · Пока не приоритет** | Нет закреплённых технологий |
+Чем ближе к центру, тем регулярнее практика. Среднее кольцо объединяет технологии из проектов и обучения, внешнее — направления для дальнейшего изучения. Распределение отражает личную оценку.
+
+### Основания карты
+
+- [Coursera](https://www.coursera.org/user/2773ef61fe070b46f5c4c6f96e4de025) — Microsoft ASP.NET Core, Meta Front-End Developer и React, Complete Git, Docker, Power BI, Azure AI, IBM Java и курсы по ML и квантовым вычислениям.
+- [GitHub](https://github.com/SavelyZhukov007) и [портфолио](https://savelyzhukov.com/) — практические проекты на C#, Python и веб-технологиях, работа с контейнерами и эксперименты с компьютерным зрением.
 
 ## 🔎 Сейчас интересно
 
@@ -48,3 +48,4 @@
 I'm Savely Zhukov, a software development student working with C#, Python and web technologies. I enjoy open-source development, machine learning and post-quantum cryptography. The radar above groups technologies by my current experience, from regular use to exploration. Find my projects at [savelyzhukov.com](https://savelyzhukov.com/) or reach me at [boss@savelyzhukov.com](mailto:boss@savelyzhukov.com).
 
 </details>
+
