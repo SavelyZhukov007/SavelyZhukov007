@@ -23,7 +23,7 @@
 
 ![Круговая карта языков, технологий, инструментов и платформ](./tech-radar.svg)
 
-Чем ближе к центру, тем регулярнее практика. Среднее кольцо объединяет технологии из проектов и обучения, внешнее — направления для дальнейшего изучения. Распределение отражает личную оценку.
+Каждая ось показывает навык по шкале от 0 до 100. Баллы — предварительная личная оценка на основе проектов и обучения. Coursera подтверждает прохождение курсов, сами баллы на платформе не выставляются.
 
 ### Основания карты
 
@@ -45,7 +45,7 @@
 <details>
 <summary>English</summary>
 
-I'm Savely Zhukov, a software development student working with C#, Python and web technologies. I enjoy open-source development, machine learning and post-quantum cryptography. The radar above groups technologies by my current experience, from regular use to exploration. Find my projects at [savelyzhukov.com](https://savelyzhukov.com/) or reach me at [boss@savelyzhukov.com](mailto:boss@savelyzhukov.com).
+I'm Savely Zhukov, a software development student working with C#, Python and web technologies. I enjoy open-source development, machine learning and post-quantum cryptography. The radar above shows estimated skill levels on a 0–100 scale, based on projects and coursework. Find my projects at [savelyzhukov.com](https://savelyzhukov.com/) or reach me at [boss@savelyzhukov.com](mailto:boss@savelyzhukov.com).
 
 </details>
 
